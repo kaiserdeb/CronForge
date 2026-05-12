@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CronForge.Example.Dashboard</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CronForge.Extensions.Hosting\CronForge.Extensions.Hosting.csproj" />
+    <ProjectReference Include="..\..\src\CronForge.Persistence.InMemory\CronForge.Persistence.InMemory.csproj" />
+    <ProjectReference Include="..\..\src\CronForge.Api\CronForge.Api.csproj" />
+    <ProjectReference Include="..\..\src\CronForge.Abstractions\CronForge.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

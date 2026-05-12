@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>CronForge.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CronForge.Abstractions\CronForge.Abstractions.csproj" />
+    <ProjectReference Include="..\CronForge.Persistence.Abstractions\CronForge.Persistence.Abstractions.csproj" />
+    <ProjectReference Include="..\CronForge.DistributedLock.Abstractions\CronForge.DistributedLock.Abstractions.csproj" />
+    <ProjectReference Include="..\CronForge.Execution\CronForge.Execution.csproj" />
+    <ProjectReference Include="..\CronForge.Metrics\CronForge.Metrics.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Cronos" Version="0.8.4" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.2" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="8.0.2" />
+  </ItemGroup>
+</Project>

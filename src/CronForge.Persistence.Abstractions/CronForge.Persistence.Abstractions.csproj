@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>CronForge.Persistence.Abstractions</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CronForge.Abstractions\CronForge.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

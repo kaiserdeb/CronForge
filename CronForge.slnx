@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/CronForge.Example/CronForge.Example.csproj" />
+    <Project Path="examples/CronForge.Example.Dashboard/CronForge.Example.Dashboard.csproj" />
+    <Project Path="examples/CronForge.Example.MultiNode/CronForge.Example.MultiNode.csproj" />
+    <Project Path="examples/CronForge.ExamplePlugin/CronForge.ExamplePlugin.csproj" />
+    <Project Path="examples/CronForge.Example.PostgreSql/CronForge.Example.PostgreSql.csproj" />
+    <Project Path="examples/CronForge.Example.SqlServer/CronForge.Example.SqlServer.csproj" />
+    <Project Path="examples/CronForge.Example.WindowsService.PluginHost/CronForge.Example.WindowsService.PluginHost.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/CronForge.Abstractions/CronForge.Abstractions.csproj" />
+    <Project Path="src/CronForge.Api/CronForge.Api.csproj" />
+    <Project Path="src/CronForge.Core/CronForge.Core.csproj" />
+    <Project Path="src/CronForge.DistributedLock.Abstractions/CronForge.DistributedLock.Abstractions.csproj" />
+    <Project Path="src/CronForge.Execution/CronForge.Execution.csproj" />
+    <Project Path="src/CronForge.Extensions.Hosting/CronForge.Extensions.Hosting.csproj" />
+    <Project Path="src/CronForge.Metrics/CronForge.Metrics.csproj" />
+    <Project Path="src/CronForge.Persistence.Abstractions/CronForge.Persistence.Abstractions.csproj" />
+    <Project Path="src/CronForge.Persistence.InMemory/CronForge.Persistence.InMemory.csproj" />
+    <Project Path="src/CronForge.Persistence.SqlServer/CronForge.Persistence.SqlServer.csproj" />
+    <Project Path="src/CronForge.Persistence.PostgreSql/CronForge.Persistence.PostgreSql.csproj" />
+    <Project Path="src/CronForge.Cli/CronForge.Cli.csproj" />
+  </Folder>
+</Solution>

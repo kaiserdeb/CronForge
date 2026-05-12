@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "CronForge.Example": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:56288;http://localhost:56289"
+    }
+  }
+}

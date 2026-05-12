@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>CronForge.Api</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CronForge.Abstractions\CronForge.Abstractions.csproj" />
+    <ProjectReference Include="..\CronForge.Persistence.Abstractions\CronForge.Persistence.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>CronForge.Persistence.InMemory</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CronForge.Persistence.Abstractions\CronForge.Persistence.Abstractions.csproj" />
+    <ProjectReference Include="..\CronForge.DistributedLock.Abstractions\CronForge.DistributedLock.Abstractions.csproj" />
+    <ProjectReference Include="..\CronForge.Extensions.Hosting\CronForge.Extensions.Hosting.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+</Project>
